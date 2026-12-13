@@ -1,0 +1,2 @@
+# Preserve the exact upstream Git blob hashes for Vial fixtures.
+examples/vial/*.json -text
